@@ -29,6 +29,8 @@ public class Main {
         dish.tick();
         dish.printReport();
 
+        
+
 
         for (int t = 3; t <= 8; t++) {
             if (t == 5) {
@@ -39,11 +41,11 @@ public class Main {
         }
 
         dish.removeDead();
-
         System.out.println("--- Final Summary ---");
         System.out.println(dish);
         Microbe top = dish.strongest();
         System.out.println("Strongest: " + (top != null ? top : "none"));
         System.out.println("Average energy: " + dish.averageEnergy());
+         System.out.println("Big microbe:" 
     }
 }
