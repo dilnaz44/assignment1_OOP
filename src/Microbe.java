@@ -34,7 +34,6 @@ public class Microbe {
         this.generation = 1;
         this.alive = true;
     }
-
     public Microbe(String name, String species) {
         this(name, species, 50, 1.0);
     }
@@ -71,6 +70,15 @@ public class Microbe {
         return true;
     }
 
+    
+public boolean isBig(int size){
+    if(size >5.0 || size=5.0){
+        return true;
+    }
+    return false;
+}
+
+    
     public boolean setSize(double size) {
         if (!(size >= 0.5 && size <= 10.0)) {
             return false;
